@@ -38,7 +38,7 @@ Athletes and fitness enthusiasts, Students learning mobile health technologies, 
 - Accelerometer (ACC) motion tracking
 - Real-time charts and signal history
 - Stable BLE connection handling
-- Clean MVVM architecture<img 
+- Clean MVVM architecture
 
 ## APIs and Technologies Used:
 
